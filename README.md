@@ -10,7 +10,7 @@
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| **[CHRONOS/546](https://chronos-546.vercel.app)** <sub>(private repo)</sub> | My semester timetable, controlled by texting a **WhatsApp bot in plain English**. An LLM parses the message, the event shows up live on the site, and reminders arrive on WhatsApp at the exact minute. 365 unit tests and Playwright CI. | Next.js 15 · Postgres · Gemini / Claude · QStash |
+| **[CHRONOS/546](https://chronos-546.vercel.app)** <sub>(private repo)</sub> | My semester timetable, controlled by texting a **WhatsApp bot in plain English**. An LLM parses the message, the event shows up live on the site, and reminders arrive on WhatsApp at the exact minute. 365 unit tests and Playwright CI. | Next.js 15 · Postgres · Gemini API · QStash |
 | **[Singhal Matta & Co.](https://github.com/matta-yuvraj/singhal-matta-and-co)** · [live](https://singhal-matta-and-co.vercel.app) | Full website redesign for a New Delhi chartered accountancy firm (est. 1973): tax calculators, a Knowledge Bank that updates itself every 6 hours, and **staff attendance with face-checked live selfies**. Costs nothing to run. | HTML/JS · Google Apps Script · MediaPipe · Vercel |
 | **[Economics Mantra](https://github.com/matta-yuvraj/economics-mantra)** · [live](https://economics-mantra.vercel.app) | Animated website for an Economics coaching institute, with a WhatsApp enquiry form that needs no backend. All content is edited from one file. | React 19 · Vite · Tailwind v4 · Motion |
 | **[Self-Driving Line Follower](https://github.com/matta-yuvraj/self-driving-line-follower)** | A Webots line-following robot built with OpenCV and PID, then trained and evaluated with machine learning. | Python · OpenCV · Webots · ML |
